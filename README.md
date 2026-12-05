@@ -25,6 +25,8 @@ Currently available for hire.
   https://vimeo.com/1252855615
 - **Airbnb — Product Motion Concept** — an unofficial concept following one guest's journey through Airbnb, from searching Big Sur to booking a forest A-frame, adding a local experience, and messaging the host. Personal project, not affiliated with or endorsed by Airbnb.
     https://vimeo.com/1252860094
+- **Every Frame Is Code** — from a single prompt to a finished animation, a bouncing ball built frame by frame, with squash, stretch and onion-skinned arcs. A short piece on the idea behind my work: motion isn't magic, it's every frame placed with intent.
+    https://vimeo.com/1252864701
 
 Watch the full showreel on Vimeo: https://vimeo.com/heisrhema
 
