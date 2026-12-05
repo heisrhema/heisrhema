@@ -23,6 +23,8 @@ Currently available for hire.
   https://vimeo.com/1252853468
 - **Stripe — Product Motion Concept** — an unofficial concept exploring Stripe's product suite as one continuous product story. Personal project, not affiliated with or endorsed by Stripe.
   https://vimeo.com/1252855615
+  - **Airbnb — Product Motion Concept** — an unofficial concept following one guest's journey through Airbnb, from searching Big Sur to booking a forest A-frame, adding a local experience, and messaging the host. Personal project, not affiliated with or endorsed by Airbnb.
+    https://vimeo.com/1252860094
 
 Watch the full showreel on Vimeo: https://vimeo.com/heisrhema
 
