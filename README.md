@@ -1,0 +1,38 @@
+# e11even
+
+> Good design is seen. Great motion is felt 🪽
+>
+> Motion graphics designer ◆
+
+Hi, I'm **e11even** — a motion graphics designer based in **Lagos, Nigeria**. I make brands move: logo animations, product stories, and UI micro-interactions that feel alive.
+
+Currently available for hire.
+
+## What I do
+
+- Motion graphics & logo animation
+- Product animation & brand films
+- UI micro-interactions
+- 3D modelling
+
+## Featured work
+
+- **e11even — Motion Graphics Designer** — logo animation
+  https://vimeo.com/1252849315
+- **UI Micro-Interactions — Loop 01** — buttons, toggles, sliders, a music player, charts, a command menu and toasts, animated to feel responsive
+  https://vimeo.com/1252853468
+- **Stripe — Product Motion Concept** — an unofficial concept exploring Stripe's product suite as one continuous product story. Personal project, not affiliated with or endorsed by Stripe.
+  https://vimeo.com/1252855615
+
+Watch the full showreel on Vimeo: https://vimeo.com/heisrhema
+
+## Connect
+
+- Vimeo: https://vimeo.com/heisrhema
+- Behance: https://www.behance.net/adedejijames1
+- Instagram: https://www.instagram.com/heis_rhema0/
+- X: https://x.com/heis_rhema0
+- TikTok: https://www.tiktok.com/@heis_rhema0
+- Pinterest: https://www.pinterest.com/heis_rhema0/
+- YouTube: https://www.youtube.com/@heis_rhema0
+- Email: adedejijames30@gmail.com
