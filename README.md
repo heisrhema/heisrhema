@@ -17,6 +17,8 @@ Currently available for hire.
 
 ## Featured work
 
+- **e11even — Showreel 2026** — sixty seconds — logo animation, UI motion, product concepts, and frame-by-frame motion, in one play
+  https://vimeo.com/1253097244
 - **e11even — Motion Graphics Designer** — logo animation
   https://vimeo.com/1252849315
 - **UI Micro-Interactions — Loop 01** — buttons, toggles, sliders, a music player, charts, a command menu and toasts, animated to feel responsive
@@ -24,11 +26,11 @@ Currently available for hire.
 - **Stripe — Product Motion Concept** — an unofficial concept exploring Stripe's product suite as one continuous product story. Personal project, not affiliated with or endorsed by Stripe.
   https://vimeo.com/1252855615
 - **Airbnb — Product Motion Concept** — an unofficial concept following one guest's journey through Airbnb, from searching Big Sur to booking a forest A-frame, adding a local experience, and messaging the host. Personal project, not affiliated with or endorsed by Airbnb.
-    https://vimeo.com/1252860094
+  https://vimeo.com/1252860094
 - **Every Frame Is Code** — from a single prompt to a finished animation, a bouncing ball built frame by frame, with squash, stretch and onion-skinned arcs. A short piece on the idea behind my work: motion isn't magic, it's every frame placed with intent.
-    https://vimeo.com/1252864701
+  https://vimeo.com/1252864701
 
-Watch the full showreel on Vimeo: https://vimeo.com/heisrhema
+Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
 ## Connect
 
