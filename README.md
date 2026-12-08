@@ -33,6 +33,8 @@ Currently available for hire.
   https://vimeo.com/1253249428
 - **Spatial Audio — Motion Concept** — an unofficial motion concept explaining Spatial Audio, from flat stereo, left and right, to sound that moves all around you. Best watched with headphones. Personal project, not affiliated with or endorsed by Apple or Dolby. Apple Music, Dolby Atmos and all trademarks belong to their owners.
   https://vimeo.com/1253489757
+- **Apple Music — Motion Concept** — an unofficial motion concept for Apple Music, album art that assembles into one word, a lossless and spatial audio moment, and a kinetic type run: Sing. Repeat. Every song. Personal project, not affiliated with or endorsed by Apple or Dolby. Apple Music, Dolby Atmos and all trademarks belong to their owners.
+  https://vimeo.com/1253661123
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
