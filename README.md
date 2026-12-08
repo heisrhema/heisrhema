@@ -31,6 +31,8 @@ Currently available for hire.
   https://vimeo.com/1252864701
 - **PancakeSwap — More Than a Swap (Motion Concept)** — an unofficial motion concept for PancakeSwap, answering "isn't that just a swap?" by walking through Trade, Earn and Build, and landing on the numbers behind it. Personal project, not affiliated with or endorsed by PancakeSwap.
   https://vimeo.com/1253249428
+- **Spatial Audio — Motion Concept** — an unofficial motion concept explaining Spatial Audio, from flat stereo, left and right, to sound that moves all around you. Best watched with headphones. Personal project, not affiliated with or endorsed by Apple or Dolby. Apple Music, Dolby Atmos and all trademarks belong to their owners.
+  https://vimeo.com/1253489757
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
