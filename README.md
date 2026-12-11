@@ -35,6 +35,8 @@ Currently available for hire.
   https://vimeo.com/1253489757
 - **Apple Music — Motion Concept** — an unofficial motion concept for Apple Music, album art that assembles into one word, a lossless and spatial audio moment, and a kinetic type run: Sing. Repeat. Every song. Personal project, not affiliated with or endorsed by Apple or Dolby. Apple Music, Dolby Atmos and all trademarks belong to their owners.
   https://vimeo.com/1253661123
+- **Raenest — Paid in Seconds** — a spec explainer for Raenest, following Tobi, a designer in Lagos, from waiting days for an international payment to getting paid in seconds with USDC. Digital dollars, explained in under two minutes. Spec work, not affiliated with or commissioned by Raenest. Trademarks belong to their owners.
+  https://vimeo.com/1254575624
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
