@@ -37,6 +37,8 @@ Currently available for hire.
   https://vimeo.com/1253661123
 - **Raenest — Paid in Seconds** — a spec explainer for Raenest, following Tobi, a designer in Lagos, from waiting days for an international payment to getting paid in seconds with USDC. Digital dollars, explained in under two minutes. Spec work, not affiliated with or commissioned by Raenest. Trademarks belong to their owners.
   https://vimeo.com/1254575624
+- **Raenest — Launch (15s)** — a 15-second launch spot for Raenest, from a payment stuck on "day 1 of waiting" to getting paid, funding and spending in seconds with stablecoins. Spec work, not affiliated with or commissioned by Raenest. Trademarks belong to their owners.
+  https://vimeo.com/1254702841
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
