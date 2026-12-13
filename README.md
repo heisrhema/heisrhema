@@ -39,6 +39,8 @@ Currently available for hire.
   https://vimeo.com/1254575624
 - **Raenest — Launch (15s)** — a 15-second launch spot for Raenest, from a payment stuck on "day 1 of waiting" to getting paid, funding and spending in seconds with stablecoins. Spec work, not affiliated with or commissioned by Raenest. Trademarks belong to their owners.
   https://vimeo.com/1254702841
+- **Qatar Airways Privilege Club — Every Journey Earns (Spec Film)** — every journey earns. A 30-second 3D motion concept for Qatar Airways Privilege Club, following Avios from everyday spending to the tier climb to a Business upgrade. Spec work, not affiliated with Qatar Airways. All figures are illustrative.
+  https://vimeo.com/1254912181
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
