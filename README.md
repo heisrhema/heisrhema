@@ -41,6 +41,8 @@ Currently available for hire.
   https://vimeo.com/1254702841
 - **Qatar Airways Privilege Club — Every Journey Earns (Spec Film)** — every journey earns. A 30-second 3D motion concept for Qatar Airways Privilege Club, following Avios from everyday spending to the tier climb to a Business upgrade. Spec work, not affiliated with Qatar Airways. All figures are illustrative.
   https://vimeo.com/1254912181
+- **mySubWallet — Your Airtime Pays Now (60s Spec Film)** — your airtime pays now. A 60-second app promo concept for mySubWallet: turning unused airtime into cash, funding the wallet in seconds, and buying data and paying bills in one place. Spec work, not affiliated with mySubWallet. Figures shown are illustrative.
+  https://vimeo.com/1255274244
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
