@@ -58,3 +58,5 @@ Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 - Pinterest: https://www.pinterest.com/heis_rhema0/
 - YouTube: https://www.youtube.com/@heis_rhema0
 - Email: adedejijames30@gmail.com
+- **Wrapped 2026 — My Year in Sound (Personal Concept)** — my 2026 in music, redesigned as a Wrapped-style story: first song, minutes listened, top genres, songs, albums and artists, built as a 2-minute vertical motion piece. Personal concept, not affiliated with Spotify or any artist shown.
+  https://vimeo.com/1255629361
