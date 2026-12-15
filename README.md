@@ -43,6 +43,8 @@ Currently available for hire.
   https://vimeo.com/1254912181
 - **mySubWallet — Your Airtime Pays Now (60s Spec Film)** — your airtime pays now. A 60-second app promo concept for mySubWallet: turning unused airtime into cash, funding the wallet in seconds, and buying data and paying bills in one place. Spec work, not affiliated with mySubWallet. Figures shown are illustrative.
   https://vimeo.com/1255274244
+- **mySubWallet — Launch Spot (20s Spec Film)** — mySubWallet has arrived. A 20-second launch cut for mySubWallet: airtime to cash instantly, data in one tap, bills, cable and flights sorted, and a dollar card for paying worldwide. Fast, reliable, affordable. Spec work, not affiliated with mySubWallet. Figures shown are illustrative.
+  https://vimeo.com/1255577770
 
 Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 
