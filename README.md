@@ -60,3 +60,5 @@ Watch the full showreel on Vimeo: https://vimeo.com/1253097244
 - Email: adedejijames30@gmail.com
 - **Wrapped 2026 — My Year in Sound (Personal Concept)** — my 2026 in music, redesigned as a Wrapped-style story: first song, minutes listened, top genres, songs, albums and artists, built as a 2-minute vertical motion piece. Personal concept, not affiliated with Spotify or any artist shown.
   https://vimeo.com/1255629361
+- **Monica — The Empty Ring (Spec Film)** — what if your crypto spoke naira? Copy your address, send the crypto, get naira, straight to your Nigerian bank. The one ring that stays empty is the conversion fee. On purpose. A 49-second app film for Monica, made for #Monica50MChallenge. Spec work, not affiliated with Monica. Rates shown are a snapshot, not a quote.
+  https://vimeo.com/1255894654
